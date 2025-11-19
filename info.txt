@@ -1,1 +1,2 @@
-This is my first assignment.
+M	info.txt
+This is a new change in a chapter two-branch. 
